@@ -1,10 +1,13 @@
 # NOP & NAP — Digital Marketing Strategy & Campaign Project (DEPI)
 
+[![Google Drive](https://img.shields.io/badge/Google%20Drive-Original%20Project%20Files-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1gmi_SIqQNsxXxa8tMxSoNiSmx5DWDuQ0?usp=sharing)
 ![Program](https://img.shields.io/badge/Program-DEPI%20Digital%20Marketing-1f6feb?style=for-the-badge)
 ![Group](https://img.shields.io/badge/Group-Group%201%20--%20750-0969da?style=for-the-badge)
 ![Market](https://img.shields.io/badge/Market-Egypt%20(Cairo%20%26%20Nationwide)-2da44e?style=for-the-badge)
 ![Channels](https://img.shields.io/badge/Channels-Facebook%20%7C%20Instagram-8250df?style=for-the-badge)
 
+> **📂 Google Drive Folder (Original Deliverables):** [Open Full Project Folder on Google Drive](https://drive.google.com/drive/folders/1gmi_SIqQNsxXxa8tMxSoNiSmx5DWDuQ0?usp=sharing)
+>
 > **Brand Positioning / USP:** *"Expert Sleep. At Your Doorstep."* — Supportive medical mattresses, ergonomic pillows, and bedding essentials backed by 1-on-1 DM buying guidance, transparent pricing, and convenient home delivery across Egypt.
 
 This repository contains the complete **Digital Marketing Final Project** for **NOP & NAP**, developed by **Group 1 – 750** under the **Digital Egypt Pioneers Initiative (DEPI)** and supervised by **Dr. Tamer Elmoghazy**. All original project deliverables, datasets, content plans, and Meta Ads Manager campaign performance screenshots are preserved in full.
